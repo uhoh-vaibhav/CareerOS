@@ -1,0 +1,12 @@
+.venv
+__pycache__
+*.pyc
+.pytest_cache
+.chroma
+.env
+.env.*
+!.env.example
+tests
+requirements-dev.txt
+remove_mocks.py
+.git

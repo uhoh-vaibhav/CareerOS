@@ -1,0 +1,6 @@
+# Enforce LF line endings for shell scripts, Dockerfiles, and CI workflows
+* text=auto
+*.sh text eol=lf
+Dockerfile text eol=lf
+*.yml text eol=lf
+*.yaml text eol=lf

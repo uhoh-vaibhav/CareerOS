@@ -5,6 +5,7 @@ services:
     rootDir: ai-service
     buildCommand: pip install -r requirements.txt
     startCommand: uvicorn app.main:app --host 0.0.0.0 --port $PORT
+    healthCheckPath: /health
     plan: free
     envVars:
       - key: GEMINI_API_KEY
@@ -20,17 +21,16 @@ services:
     rootDir: backend
     buildCommand: npm install --include=dev && npm run build
     startCommand: npm start
+    healthCheckPath: /health
     plan: free
     envVars:
       - key: DATABASE_URL
         sync: false
       - key: JWT_SECRET
         generateValue: true
+      # Render free services cannot receive private-network traffic; set to public https://careeros-ai-xxxx.onrender.com URL
       - key: AI_SERVICE_URL
-        fromService:
-          type: web
-          name: careeros-ai
-          property: host
+        sync: false
       - key: NODE_ENV
         value: production
       - key: CORS_ORIGIN

@@ -1,0 +1,12 @@
+node_modules
+.next
+out
+.env
+.env.*
+!.env.example
+tests
+*.log
+.git
+*.py
+tsconfig.tsbuildinfo
+eslint.config.mjs

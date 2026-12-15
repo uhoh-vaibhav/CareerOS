@@ -1,0 +1,1696 @@
+I want you to prepare the **Final Project Report for my CareerOS project** based on the actual project implementation.
+
+This is an MCA academic project.
+
+Do NOT write a generic report.
+
+Do NOT invent features, technologies, APIs, deployment details, scores, diagrams, tables, screenshots, or implementation claims.
+
+First inspect the complete project repository and understand what CareerOS actually implements.
+
+Then prepare a professional academic report based only on the real implementation.
+
+---
+
+# IMPORTANT SUBMISSION DETAILS
+
+Submission Deadline:
+21 September 2026
+
+Submission requirements:
+
+* Soft copy of Final Project Report
+* ZIP file of complete project OR GitHub repository link
+* Working demonstration is important
+* Implementation is important
+* Deployment is important
+* Viva is important
+
+C-3 Evaluation by Non-Guide:
+40 Marks
+
+Evaluation components:
+
+* 100% Project Implementation, Deployment & Viva – Demo #2
+* Functionalities / Features Demonstrated: 5 Marks
+* Project Design (UI, Algorithm, Database): 5 Marks
+* Viva: 5 Marks
+* Project Diary: 5 Marks
+* Final Project Report (Structure & Formatting): 5 Marks
+* Responsible Usage of AI: 5 Marks
+* Attendance: 10 Marks
+
+The report should therefore strongly support:
+
+* functionality demonstration
+* system design
+* implementation
+* deployment
+* viva
+* responsible AI
+* project diary
+* final presentation/demo
+
+---
+
+# PROJECT NAME
+
+CareerOS
+
+CareerOS is an AI-powered career development and guidance platform.
+
+However, do NOT rely only on this description.
+
+Inspect the repository to identify exactly what has actually been implemented.
+
+---
+
+# FIRST STEP — PROJECT INSPECTION
+
+Before writing the report, inspect the complete repository.
+
+Understand:
+
+* frontend
+* backend
+* AI service
+* database
+* API architecture
+* authentication
+* resume processing
+* AI/LLM integration
+* skill gap system
+* roadmap
+* milestones
+* AI-generated study material
+* AI Mentor
+* mock interview
+* interview scoring
+* portfolio
+* certificates
+* overview/dashboard
+* Career Readiness Score
+* deployment files
+* Docker files
+* environment configuration
+* database schema
+* DTOs
+* API routes
+* prompts
+* services
+* project structure
+
+Do not immediately start writing.
+
+Build an internal understanding first.
+
+---
+
+# VERIFY IMPLEMENTED FEATURES
+
+Determine which of the following actually exist:
+
+* User authentication
+* User profile
+* Resume upload
+* Resume parsing
+* AI resume analysis
+* ATS / resume score
+* Resume skill extraction
+* Target role selection
+* Skill Gap Analysis
+* Matched skills
+* Missing skills
+* Role match
+* Personalized roadmap
+* Roadmap phases
+* Milestones
+* Progress tracking
+* Learning resources
+* AI-generated learning material
+* AI Mentor
+* Career-context-aware mentor
+* Mock Interview
+* Voice-enabled interview
+* AI-generated questions
+* AI interview evaluation
+* Portfolio
+* Cover Letters
+* Certificates
+* Career Readiness Score
+* Overview dashboard
+* Progress analytics
+* Deployment
+
+Only document functionality that exists.
+
+If something is partially implemented, say so accurately.
+
+---
+
+# REPORT STYLE
+
+Write in formal but natural academic English.
+
+Avoid:
+
+* excessive marketing language
+* exaggerated claims
+* vague statements
+* AI-style repetitive writing
+* unsupported claims
+
+The report should sound like an MCA student project report.
+
+Use clear explanations suitable for faculty and external evaluators.
+
+---
+
+# TARGET REPORT SIZE
+
+Prepare enough content for a substantial final project report.
+
+Aim approximately:
+
+60–90 pages after adding:
+
+* diagrams
+* screenshots
+* tables
+* references
+* code snippets
+* appendices
+
+Do NOT artificially inflate content with repetition.
+
+Prioritize technical depth.
+
+---
+
+# REPORT STRUCTURE
+
+Generate the report using the following structure.
+
+---
+
+# FRONT MATTER
+
+## Title Page
+
+Include placeholders for:
+
+Project Title:
+CareerOS
+
+Student Name:
+[STUDENT NAME]
+
+Register / Roll Number:
+[ROLL NUMBER]
+
+Programme:
+Master of Computer Applications (MCA)
+
+Institution:
+CHRIST (Deemed to be University)
+
+Campus:
+Delhi NCR Campus
+
+Guide:
+[GUIDE NAME]
+
+Academic Year:
+2026
+
+Use placeholders where information cannot be found.
+
+---
+
+## Certificate
+
+Create a formal project certificate template if required.
+
+Do not invent guide signatures.
+
+---
+
+## Student Declaration
+
+Create an appropriate academic declaration.
+
+---
+
+## Acknowledgement
+
+Write a concise acknowledgement.
+
+Mention:
+
+* project guide
+* department
+* institution
+* faculty
+* resources/support
+
+Do not overdo emotional language.
+
+---
+
+## Abstract
+
+Approximately 250–400 words.
+
+Explain:
+
+* career guidance problem
+* CareerOS solution
+* AI/LLM use
+* resume analysis
+* skill-gap detection
+* roadmap generation
+* mentoring
+* interview preparation
+* major architecture
+* results / outcomes
+
+Do not claim accuracy metrics unless they have actually been measured.
+
+---
+
+## Table of Contents
+
+Prepare headings suitable for automatic TOC generation.
+
+---
+
+## List of Figures
+
+Create expected figure titles.
+
+Examples:
+
+* CareerOS System Architecture
+* Resume Analysis Page
+* Skill Gap Analysis Page
+* Learning Roadmap
+* AI Mentor
+* Mock Interview
+* Career Readiness Dashboard
+
+Do not invent screenshot numbers until actual screenshots are inserted.
+
+---
+
+## List of Tables
+
+Prepare relevant table titles.
+
+---
+
+# CHAPTER 1 — INTRODUCTION
+
+Include:
+
+## 1.1 Background
+
+Discuss:
+
+* career decision complexity
+* resume optimization
+* skill gaps
+* role alignment
+* interview preparation
+* fragmented career tools
+* growing role of AI
+
+## 1.2 Problem Statement
+
+Explain that users often need separate tools for:
+
+* resume analysis
+* ATS checks
+* skill-gap analysis
+* learning roadmap
+* mentoring
+* interview preparation
+* portfolio assessment
+
+CareerOS attempts to connect these.
+
+## 1.3 Proposed Solution
+
+Explain CareerOS architecture at a high level.
+
+## 1.4 Objectives
+
+Use measurable technical objectives where possible.
+
+Examples:
+
+* analyze resume content
+* identify role-relevant skill gaps
+* generate personalized learning roadmap
+* provide milestone-level guidance
+* generate study material
+* provide contextual AI mentoring
+* simulate role-specific interviews
+* calculate readiness indicators
+
+Only include objectives supported by implementation.
+
+## 1.5 Scope
+
+Explain current project scope.
+
+## 1.6 Limitations
+
+Mention realistic current limitations.
+
+## 1.7 Organization of Report
+
+Briefly describe chapters.
+
+---
+
+# CHAPTER 2 — LITERATURE REVIEW / EXISTING SYSTEMS
+
+Research and describe categories such as:
+
+* ATS resume analysis platforms
+* career guidance systems
+* skill assessment tools
+* online learning platforms
+* AI career assistants
+* interview preparation platforms
+
+Compare their strengths and limitations conceptually.
+
+Do not fabricate academic claims.
+
+Where literature citations are required, clearly mark areas requiring real references.
+
+Create a comparison table:
+
+Feature
+Existing Tools
+CareerOS
+
+Possible dimensions:
+
+Resume Analysis
+Skill Gap
+Learning Roadmap
+AI Mentor
+Interview
+Integrated Career Context
+
+Do not claim competitors lack functionality unless verified.
+
+---
+
+# CHAPTER 3 — REQUIREMENT ANALYSIS
+
+## 3.1 Functional Requirements
+
+Derive from actual implementation.
+
+Possible areas:
+
+Authentication
+
+Resume Management
+
+Resume Analysis
+
+Skill Gap
+
+Target Role
+
+Roadmap
+
+Milestones
+
+Study Material
+
+AI Mentor
+
+Mock Interview
+
+Portfolio
+
+Dashboard
+
+## 3.2 Non-Functional Requirements
+
+Examples:
+
+Security
+
+Usability
+
+Scalability
+
+Maintainability
+
+Performance
+
+Reliability
+
+Responsiveness
+
+Privacy
+
+## 3.3 User Requirements
+
+Describe the main user.
+
+## 3.4 Hardware Requirements
+
+Use realistic development/deployment requirements.
+
+## 3.5 Software Requirements
+
+Derive actual stack from repository.
+
+## 3.6 Feasibility Study
+
+Technical
+
+Operational
+
+Economic
+
+---
+
+# CHAPTER 4 — SYSTEM ANALYSIS AND DESIGN
+
+This chapter is especially important because:
+
+Project Design = 5 marks.
+
+Include:
+
+## 4.1 Overall System Architecture
+
+Explain:
+
+Frontend
+↓
+Backend
+↓
+AI Service
+↓
+LLM
+↓
+Database
+
+Adapt this to actual implementation.
+
+## 4.2 Architecture Diagram
+
+Generate a Mermaid or textual specification suitable for creating a diagram.
+
+## 4.3 Module Architecture
+
+Modules should reflect actual CareerOS modules.
+
+## 4.4 Use Case Diagram
+
+Provide Mermaid/PlantUML specification.
+
+## 4.5 Data Flow Diagram
+
+Include Level 0 and Level 1 where appropriate.
+
+## 4.6 Sequence Diagram
+
+Include flows such as:
+
+Resume Analysis
+
+Skill Gap Generation
+
+Roadmap Generation
+
+AI Mentor
+
+Mock Interview
+
+## 4.7 Activity Diagram
+
+For main user journey.
+
+## 4.8 UI Design Principles
+
+Explain:
+
+* sidebar navigation
+* CareerOS theme
+* responsive design
+* cards
+* loading states
+* empty states
+* error states
+* accessibility considerations
+
+Use actual UI.
+
+---
+
+# CHAPTER 5 — DATABASE DESIGN
+
+Inspect actual database schema.
+
+Do not invent tables.
+
+Include:
+
+## 5.1 Database Technology
+
+Explain actual DB.
+
+## 5.2 Database Schema
+
+List actual models/tables.
+
+Possible examples depending on implementation:
+
+User
+
+Resume
+
+ResumeAnalysis
+
+SkillGap
+
+Roadmap
+
+Milestone
+
+Interview
+
+InterviewFeedback
+
+Portfolio
+
+MentorConversation
+
+## 5.3 Entity Relationship Diagram
+
+Generate a diagram specification from actual schema.
+
+## 5.4 Important Fields
+
+Create tables:
+
+Field
+Type
+Description
+
+## 5.5 Relationships
+
+Explain foreign keys and ownership.
+
+## 5.6 User Data Isolation
+
+Explain how records are scoped to users.
+
+---
+
+# CHAPTER 6 — TECHNOLOGIES USED
+
+Inspect repository before writing.
+
+Explain actual technologies.
+
+Possible categories:
+
+Frontend:
+React
+TypeScript
+Vite
+Tailwind
+etc.
+
+Backend:
+Node.js
+Express
+Prisma
+etc.
+
+AI Service:
+Python
+FastAPI
+
+Database:
+PostgreSQL
+
+AI/LLM Provider:
+Use actual provider/model from implementation.
+
+Deployment:
+Use actual services/config.
+
+Version Control:
+Git / GitHub
+
+Do not list technologies that are not used.
+
+For each technology explain:
+
+* purpose
+* reason for selection
+* where used
+
+---
+
+# CHAPTER 7 — SYSTEM IMPLEMENTATION
+
+This should be one of the largest chapters.
+
+For every implemented module, include:
+
+* purpose
+* workflow
+* frontend
+* backend
+* database
+* AI involvement
+* input
+* processing
+* output
+* screenshot placeholder
+* key implementation detail
+
+Possible subsections:
+
+## 7.1 Authentication and Profile
+
+## 7.2 Resume Upload
+
+## 7.3 Resume Parsing
+
+## 7.4 AI Resume Analysis
+
+## 7.5 ATS / Resume Readiness
+
+## 7.6 Skill Extraction
+
+## 7.7 Target Role Selection
+
+## 7.8 Skill Gap Analysis
+
+Explain:
+
+Resume skills
++
+Target role
+↓
+Matched / Missing / Transferable Skills
+
+## 7.9 Learning Roadmap
+
+Explain personalized generation.
+
+## 7.10 Roadmap Milestones
+
+Explain:
+
+Roadmap
+→ Phase
+→ Milestone
+→ Checklist
+
+## 7.11 Learning Resources
+
+## 7.12 AI-Generated Study Material
+
+Explain:
+
+Quick Notes
+
+Detailed Lesson
+
+Cheat Sheet
+
+Practice Questions
+
+Mini Project
+
+only if implemented.
+
+## 7.13 AI Career Mentor
+
+Explain context awareness.
+
+## 7.14 Mock Interview
+
+Explain:
+
+question generation
+text/voice input
+evaluation
+
+## 7.15 Portfolio
+
+## 7.16 Career Readiness
+
+## 7.17 Overview Dashboard
+
+---
+
+# CHAPTER 8 — ALGORITHMS AND CORE LOGIC
+
+Project Design includes algorithm marks.
+
+Document actual logic.
+
+Possible algorithms:
+
+## 8.1 Skill Normalization
+
+Example:
+
+nodejs → Node.js
+
+reactjs → React
+
+## 8.2 Skill Matching
+
+Explain matching logic.
+
+## 8.3 Role Match Calculation
+
+If implemented.
+
+Provide formula.
+
+Do not invent one if the application uses another method.
+
+## 8.4 Roadmap Generation
+
+Explain prerequisites and priorities.
+
+## 8.5 Milestone Progress
+
+Example if actual logic is:
+
+Progress =
+Completed Milestones / Total Milestones × 100
+
+## 8.6 Current Milestone Selection
+
+## 8.7 Career Readiness Calculation
+
+Use actual weights/calculation.
+
+## 8.8 Interview Evaluation
+
+Explain AI-assisted evaluation.
+
+## 8.9 Stale Data Detection
+
+If implemented.
+
+## 8.10 Next Best Action
+
+If implemented.
+
+For each algorithm provide pseudocode where helpful.
+
+---
+
+# CHAPTER 9 — AI AND LLM INTEGRATION
+
+This chapter is important.
+
+Explain actual implementation of:
+
+## 9.1 Why LLM is Used
+
+## 9.2 LLM Architecture
+
+## 9.3 Shared LLM Client
+
+If implemented.
+
+## 9.4 Prompt Engineering
+
+Describe prompts for:
+
+Resume
+
+Skill Gap
+
+Roadmap
+
+Study
+
+Mentor
+
+Interview generation
+
+Interview evaluation
+
+Do not reproduce secrets.
+
+## 9.5 Structured Output
+
+Explain JSON/Pydantic validation.
+
+## 9.6 Context Injection
+
+Explain how CareerOS gives current user context to AI.
+
+## 9.7 Hallucination Reduction
+
+Examples:
+
+* only use resume evidence
+* avoid invented skills
+* validate structured output
+* don't invent URLs
+* no fake fallback
+
+## 9.8 AI Error Handling
+
+---
+
+# CHAPTER 10 — RESPONSIBLE USAGE OF AI
+
+This chapter directly addresses:
+
+Responsible Usage of AI = 5 Marks
+
+Make it detailed and academically strong.
+
+Include:
+
+## 10.1 Transparency
+
+Explain AI-generated outputs are advisory.
+
+## 10.2 Human Decision-Making
+
+CareerOS does not guarantee employment or hiring.
+
+## 10.3 Resume Evidence
+
+AI should not invent candidate skills or achievements.
+
+## 10.4 Privacy
+
+Explain handling of user resume/career data.
+
+Do not claim compliance certifications unless actually present.
+
+## 10.5 Bias
+
+Explain potential AI bias in career recommendations.
+
+## 10.6 Hallucinations
+
+Discuss potential incorrect information.
+
+## 10.7 Resource Verification
+
+Explain preference for official resources.
+
+## 10.8 AI-Generated Learning Material
+
+Explain disclaimer and verification.
+
+## 10.9 Interview Evaluation Limitations
+
+Explain AI scoring is advisory, not equivalent to human recruiter assessment.
+
+## 10.10 Responsible Failure Handling
+
+If AI fails, do not return fake results.
+
+## 10.11 Academic Use of AI During Project Development
+
+Explain transparently that AI tools may have assisted with:
+
+* ideation
+* debugging
+* documentation
+* prompt development
+
+while implementation decisions and validation remain the developer's responsibility.
+
+Phrase this responsibly.
+
+---
+
+# CHAPTER 11 — API DESIGN
+
+Inspect actual routes.
+
+Create an API table:
+
+Method
+
+Endpoint
+
+Authentication
+
+Input
+
+Output
+
+Purpose
+
+Group by:
+
+Auth
+
+Resume
+
+Skill Gap
+
+Roadmap
+
+Mentor
+
+Study
+
+Interview
+
+Portfolio
+
+Dashboard
+
+Only document actual endpoints.
+
+---
+
+# CHAPTER 12 — USER INTERFACE DESIGN
+
+Include final screenshots.
+
+For each page explain:
+
+* purpose
+* user actions
+* displayed information
+
+Include:
+
+Overview
+
+Resume
+
+Skill Gap
+
+Roadmap
+
+Study Material
+
+AI Mentor
+
+Mock Interview
+
+Portfolio
+
+Profile
+
+Use figure captions.
+
+Example:
+
+Figure 12.3: Skill Gap Analysis Interface
+
+---
+
+# CHAPTER 13 — TESTING
+
+This is very important for demonstrating implementation quality.
+
+Include:
+
+## 13.1 Testing Strategy
+
+Manual
+
+API
+
+Integration
+
+End-to-End
+
+## 13.2 Functional Test Cases
+
+Create table:
+
+Test ID
+
+Feature
+
+Input
+
+Expected Result
+
+Actual Result
+
+Status
+
+## 13.3 Integration Tests
+
+Especially test:
+
+Resume → Skill Gap
+
+Skill Gap → Roadmap
+
+Roadmap → Mentor
+
+Roadmap → Study
+
+Interview → Readiness
+
+## 13.4 Authentication Tests
+
+## 13.5 Error Handling Tests
+
+## 13.6 AI Response Validation Tests
+
+## 13.7 Persistence Tests
+
+Test logout/login.
+
+## 13.8 Cross-User Isolation
+
+If tested.
+
+## 13.9 Screenshots / Evidence
+
+---
+
+# CHAPTER 14 — DEPLOYMENT
+
+This chapter is important because the evaluator emphasizes deployment.
+
+Inspect the actual project.
+
+Document:
+
+## 14.1 Deployment Architecture
+
+## 14.2 Frontend Deployment
+
+## 14.3 Backend Deployment
+
+## 14.4 AI Service Deployment
+
+## 14.5 Database Hosting
+
+## 14.6 Environment Variables
+
+Do not expose secret values.
+
+## 14.7 Docker
+
+If used.
+
+## 14.8 Build Process
+
+## 14.9 Deployment Challenges
+
+## 14.10 Live Application URL
+
+Placeholder if not yet deployed.
+
+## 14.11 GitHub Repository
+
+Placeholder if needed.
+
+Do not claim production deployment if only local development exists.
+
+If deployment is incomplete, clearly identify that as pending.
+
+---
+
+# CHAPTER 15 — RESULTS AND DISCUSSION
+
+Describe what CareerOS successfully demonstrates.
+
+Use actual observations.
+
+Examples:
+
+* resume analysis
+* dynamic role analysis
+* roadmap generation
+* milestone tracking
+* AI contextual responses
+* interview feedback
+
+Do not invent performance statistics.
+
+Discuss qualitative results if quantitative benchmarking was not performed.
+
+---
+
+# CHAPTER 16 — CHALLENGES AND SOLUTIONS
+
+Document real engineering challenges found during development.
+
+Possible examples if supported by Git/project history:
+
+* data synchronization
+* stale frontend state
+* AI context consistency
+* DTO mismatches
+* duplicate patch files
+* prompt formatting
+* JSON response parsing
+* milestone persistence
+* voice input
+* API wiring
+* responsive UI
+* deployment configuration
+
+For each:
+
+Problem
+
+Root Cause
+
+Solution
+
+Outcome
+
+---
+
+# CHAPTER 17 — PROJECT DIARY
+
+Project Diary = 5 Marks.
+
+Generate a professional diary template.
+
+Columns:
+
+Date
+
+Task / Activity
+
+Module
+
+Work Completed
+
+Issue / Observation
+
+Resolution
+
+Next Action
+
+Create entries based on real Git/project history where possible.
+
+Do not invent specific dates of development if they cannot be determined.
+
+When exact dates are unavailable, create a fillable template rather than fake dates.
+
+Include major phases:
+
+Planning
+
+SRS
+
+Design
+
+Frontend
+
+Backend
+
+Resume
+
+Skill Gap
+
+Roadmap
+
+AI Mentor
+
+Mock Interview
+
+Testing
+
+Deployment
+
+Final Report
+
+---
+
+# CHAPTER 18 — LIMITATIONS
+
+Describe realistic limitations.
+
+Potential examples:
+
+* AI output can be inaccurate
+* ATS score is CareerOS's internal assessment, not a specific employer's proprietary ATS
+* skill detection depends on resume text quality
+* role requirement knowledge may evolve
+* AI interview feedback is not a human recruiter assessment
+* browser speech recognition may vary
+* external resources may change
+* network/LLM availability dependency
+
+Only include applicable limitations.
+
+---
+
+# CHAPTER 19 — FUTURE SCOPE
+
+Possible areas:
+
+Job matching
+
+Job API integrations
+
+Recruiter dashboard
+
+Company-specific interview preparation
+
+Adaptive learning
+
+Skill verification via assessments
+
+Certification validation
+
+Career analytics
+
+Resume version comparison
+
+Collaborative mentoring
+
+Mobile application
+
+Do not present future features as already implemented.
+
+---
+
+# CHAPTER 20 — CONCLUSION
+
+Write a substantial conclusion.
+
+Summarize:
+
+* original problem
+* implemented system
+* main features
+* integrated architecture
+* AI usage
+* learning outcomes
+* project result
+
+Do not exaggerate.
+
+---
+
+# REFERENCES
+
+Use IEEE reference format.
+
+Include actual reliable sources for:
+
+* technologies
+* AI/LLM concepts
+* ATS/career systems
+* frameworks
+* official documentation
+* relevant academic research
+
+Prefer:
+
+official documentation
+
+academic papers
+
+books
+
+credible technical sources
+
+Do NOT fabricate references.
+
+If web access is unavailable, insert:
+
+[REFERENCE REQUIRED]
+
+instead of inventing citations.
+
+---
+
+# APPENDICES
+
+Possible appendices:
+
+Appendix A:
+Important API Routes
+
+Appendix B:
+Database Schema
+
+Appendix C:
+Selected Code Snippets
+
+Appendix D:
+LLM Prompt Examples
+
+Appendix E:
+Test Cases
+
+Appendix F:
+Deployment Configuration
+
+Appendix G:
+Screenshots
+
+Appendix H:
+GitHub Repository
+
+---
+
+# SCREENSHOT PLAN
+
+Create a list of screenshots I should capture from the working application.
+
+For each screenshot specify:
+
+* page
+* what state to show
+* why it matters in report
+* suggested figure caption
+
+Example:
+
+Skill Gap Analysis
+
+State:
+Android Developer selected with matched/missing skills visible
+
+Caption:
+"CareerOS Skill Gap Analysis for Selected Target Role"
+
+Do this for all major features.
+
+---
+
+# VIVA SUPPORT
+
+At the end, create a separate:
+
+"Viva Preparation Notes"
+
+Include likely questions and concise answers for:
+
+Why did you build CareerOS?
+
+What problem does it solve?
+
+What is the architecture?
+
+Why separate AI service?
+
+Why use an LLM?
+
+How does Skill Gap work?
+
+How does Roadmap work?
+
+How does Mentor get context?
+
+How is AI used responsibly?
+
+How is Career Readiness calculated?
+
+How is data synchronized?
+
+How do you prevent hallucination?
+
+What happens when the LLM fails?
+
+Why this database?
+
+How did you deploy it?
+
+What was the biggest technical challenge?
+
+What would you improve next?
+
+Answers must reflect actual implementation.
+
+---
+
+# DEMO SUPPORT
+
+Create a recommended final demo sequence.
+
+The demo should be optimized for evaluation.
+
+Example:
+
+1. Login
+2. Overview
+3. Upload Resume
+4. Show AI Resume Analysis
+5. Select Target Role
+6. Skill Gap Analysis
+7. Learning Roadmap
+8. Milestone
+9. Generate Study Material
+10. AI Mentor
+11. Mock Interview
+12. Interview Result
+13. Updated Overview
+14. Deployment / GitHub
+
+Provide approximate time allocation.
+
+Target:
+8–12 minute polished demo.
+
+---
+
+# RUBRIC MAPPING
+
+At the end of the report preparation, create a table:
+
+Evaluation Criterion
+
+Marks
+
+Where Demonstrated
+
+Evidence
+
+Cover:
+
+Functionalities / Features
+5
+
+Project Design
+5
+
+Viva
+5
+
+Project Diary
+5
+
+Final Report
+5
+
+Responsible AI
+5
+
+Deployment / Demo
+
+This should help ensure nothing is missed.
+
+---
+
+# FORMATTING GUIDELINES
+
+Use consistent academic formatting.
+
+Recommended unless university template says otherwise:
+
+Font:
+Times New Roman
+
+Body:
+12 pt
+
+Chapter Heading:
+16 pt bold
+
+Section:
+14 pt bold
+
+Subsection:
+12 pt bold
+
+Line Spacing:
+1.5
+
+Text Alignment:
+Justified
+
+Margins:
+1 inch / university standard
+
+Figure caption:
+Figure X.Y: Description
+
+Table caption:
+Table X.Y: Description
+
+Page numbers:
+consistent
+
+Do not override an official university template if one is provided.
+
+---
+
+# IMPORTANT ACCURACY RULE
+
+Every technical claim must come from one of:
+
+1. actual repository implementation
+2. actual database schema
+3. actual configuration
+4. actual testing
+5. reliable cited source
+
+Never invent:
+
+deployment
+
+features
+
+metrics
+
+accuracy
+
+test results
+
+APIs
+
+technology usage
+
+AI provider
+
+security measures
+
+If something cannot be verified:
+
+mark it clearly for manual confirmation.
+
+---
+
+# EXECUTION ORDER
+
+Follow this process:
+
+PHASE 1
+Inspect repository
+
+PHASE 2
+Create project implementation summary
+
+PHASE 3
+Identify missing information
+
+PHASE 4
+Prepare report outline
+
+PHASE 5
+Write chapters
+
+PHASE 6
+Generate diagram specifications
+
+PHASE 7
+Generate tables/test cases
+
+PHASE 8
+Prepare responsible AI chapter
+
+PHASE 9
+Prepare screenshot checklist
+
+PHASE 10
+Prepare project diary
+
+PHASE 11
+Prepare deployment chapter
+
+PHASE 12
+Prepare viva questions
+
+PHASE 13
+Prepare demo flow
+
+PHASE 14
+Check report against evaluation rubric
+
+PHASE 15
+Perform consistency review
+
+---
+
+# FINAL CONSISTENCY CHECK
+
+Before finishing, check that:
+
+* project name is consistently CareerOS
+* technology names are consistent
+* modules match implementation
+* diagrams match architecture
+* database tables match schema
+* API endpoints match source
+* screenshots correspond to real pages
+* AI claims are responsible
+* no feature is documented twice inconsistently
+* conclusion matches actual project
+* future scope is clearly separate from current implementation
+* references are real
+* numbering is correct
+
+---
+
+# FINAL OUTPUT REQUIRED
+
+Provide:
+
+1. Complete report draft
+
+2. Chapter-wise structure
+
+3. Abstract
+
+4. Diagrams in Mermaid or PlantUML
+
+5. Tables
+
+6. Test cases
+
+7. Project diary
+
+8. Responsible AI section
+
+9. Screenshot checklist
+
+10. Deployment checklist
+
+11. Viva questions with answers
+
+12. Demo sequence
+
+13. Rubric mapping
+
+14. List of information still requiring manual confirmation
+
+Do not claim the final report is submission-ready until all placeholders and unverified information have been identified.
